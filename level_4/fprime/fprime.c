@@ -27,7 +27,8 @@ void	fprime(int n)
 	}
 	else if (n < 0)
 		return;
-	while(div <= n)
+	div = 1;
+	while(n > div)
 	{
 		if (div % n == 0)
 		{
